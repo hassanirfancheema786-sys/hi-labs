@@ -1,0 +1,26 @@
+backend:
+  name: github
+  repo: 
+hassanirfancheema786-sys/hi-labs   # change to your GitHub username/repository
+  branch: main
+media_folder: assets/uploads
+public_folder: assets/uploads
+collections:
+  - name: site
+    label: Website
+    files:
+      - name: projects
+        label: Projects
+        file: content/projects.json
+        fields:
+          - name: items
+            label: Projects
+            label_singular: Project
+            widget: list
+            fields:
+              - {name: title, label: Title, widget: string}
+              - {name: service, label: Service, widget: select, options: [websites, pos, ads, animation, design]}
+              - {name: description, label: Description, widget: text, required: false}
+              - {name: image, label: Image, widget: image, required: false}
+              - {name: youtube, label: YouTube link, widget: string, required: false}
+              - {name: video, label: Small video file, widget: file, required: false}
