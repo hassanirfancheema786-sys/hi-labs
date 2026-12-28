@@ -1,7 +1,6 @@
 backend:
   name: github
-  repo: 
-hassanirfancheema786-sys/hi-labs   # change to your GitHub username/repository
+  repo: hassanirfancheema786-sys/hi-labs
   branch: main
 media_folder: assets/uploads
 public_folder: assets/uploads
